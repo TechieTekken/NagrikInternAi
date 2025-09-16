@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope:wght@400;500;700;800&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>NagrikInternAi - Internship Recommendations</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+    :root {
+      --primary-color: #137fec;
+      --secondary-color: #f0f8ff;
+    }
+    .progress-bar-gradient {
+      background: linear-gradient(90deg, #137fec 0%, #68a9f0 100%);
+    }
+  </style>
+</head>
+<body class="bg-[var(--secondary-color)]" style='font-family: Manrope, "Noto Sans", sans-serif;'>
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 px-10 py-4 bg-white">
+<div class="flex items-center gap-3 text-gray-800">
+<div class="size-8 text-[var(--primary-color)]">
+<svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"></path>
+<path d="M12 12.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5zm0-7c-1.38 0-2.5 1.12-2.5 2.5S10.62 10.5 12 10.5s2.5-1.12 2.5-2.5S13.38 5.5 12 5.5z"></path>
+<path d="M12 14.5c-2.07 0-3.88.92-5.06 2.37.52.37 1.08.68 1.68.92C9.53 16.73 10.74 16 12 16s2.47.73 3.38 1.79c.6-.24 1.16-.55 1.68-.92C15.88 15.42 14.07 14.5 12 14.5z"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold leading-tight tracking-[-0.015em]">NagrikInternAi</h1>
+</div>
+<nav class="flex items-center gap-8">
+<a class="text-sm font-medium text-gray-600 hover:text-gray-900" href="../index.html">Home</a>
+<a class="text-sm font-medium text-gray-600 hover:text-gray-900" href="../profile_analysis/code.html">Profile</a>
+<a class="text-sm font-bold text-[var(--primary-color)]" href="../internship_recommendations_1/code.html">Recommendations</a>
+<a class="text-sm font-medium text-gray-600 hover:text-gray-900" href="../NagrikInternAi_chatbot/code.html">Chatbot</a>
+<a class="text-sm font-medium text-gray-600 hover:text-gray-900" href="../dashboard/code.html">Dashboard</a>
+</nav>
+<div class="flex items-center justify-end">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-white shadow-md" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAw2lVfs6kx6Jd1igGchQdGLqw3Kz5JXI5CKvpYfltTlT0OrwTPqYWGFfNvAmMeKS5Ev5Pyj_XKToA9WmbMriaVNYDyBmeIz5vydbkKSl04l3Ug73wUxLpbe5yTwo4C-8z2esIbm1a1B72kI1P2MR-eHRZF4OGIQ_fAiichmShwqUIL4enfr_hBkoJIyuaUCQX9aTJZ-O6-OwNPSZ_uDKkXKMifxgeY2sHs1brByeuPND68cXKku2uQJhGR67C0evHnNLvDizaLrzY");'></div>
+</div>
+</header>
+<main class="px-10 md:px-20 lg:px-40 flex flex-1 justify-center py-10">
+<div class="layout-content-container flex flex-col max-w-5xl flex-1 gap-8">
+<h2 class="text-gray-800 text-4xl font-bold leading-tight">Recommended Internships</h2>
+<div class="relative">
+<input class="w-full pl-10 pr-4 py-3 bg-white border border-gray-200 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] focus:border-transparent transition-shadow text-gray-700 placeholder-gray-400" placeholder="Search by keyword, company, or location..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"> search </span>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-1">
+<h3 class="text-gray-800 text-lg font-bold leading-tight">Data Analyst Intern</h3>
+<p class="text-gray-500 text-sm">Tech Solutions Inc.</p>
+<div class="flex items-center text-gray-500 text-sm gap-4 mt-1">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">location_on</span>Remote</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">schedule</span>3 Months</span>
+</div>
+</div>
+<div class="bg-red-100 text-red-700 text-xs font-semibold px-3 py-1 rounded-full"> Skill Gap: Power BI </div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex gap-4 justify-between items-center">
+<p class="text-gray-600 text-sm font-medium">Match Score</p>
+<p class="text-[var(--primary-color)] text-sm font-bold">85%</p>
+</div>
+<div class="w-full rounded-full bg-gray-200 h-2.5">
+<div class="progress-bar-gradient h-2.5 rounded-full" style="width: 85%;"></div>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-1">
+<h3 class="text-gray-800 text-lg font-bold leading-tight">Marketing Intern</h3>
+<p class="text-gray-500 text-sm">Global Marketing Group</p>
+<div class="flex items-center text-gray-500 text-sm gap-4 mt-1">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">location_on</span>New York, NY</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">schedule</span>6 Months</span>
+</div>
+</div>
+<div class="bg-red-100 text-red-700 text-xs font-semibold px-3 py-1 rounded-full"> Skill Gap: Social Media Marketing </div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex gap-4 justify-between items-center">
+<p class="text-gray-600 text-sm font-medium">Match Score</p>
+<p class="text-[var(--primary-color)] text-sm font-bold">78%</p>
+</div>
+<div class="w-full rounded-full bg-gray-200 h-2.5">
+<div class="progress-bar-gradient h-2.5 rounded-full" style="width: 78%;"></div>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-1">
+<h3 class="text-gray-800 text-lg font-bold leading-tight">Software Engineering Intern</h3>
+<p class="text-gray-500 text-sm">Innovate Software</p>
+<div class="flex items-center text-gray-500 text-sm gap-4 mt-1">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">location_on</span>San Francisco, CA</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">schedule</span>3 Months</span>
+</div>
+</div>
+<div class="bg-red-100 text-red-700 text-xs font-semibold px-3 py-1 rounded-full"> Skill Gap: Python </div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex gap-4 justify-between items-center">
+<p class="text-gray-600 text-sm font-medium">Match Score</p>
+<p class="text-[var(--primary-color)] text-sm font-bold">92%</p>
+</div>
+<div class="w-full rounded-full bg-gray-200 h-2.5">
+<div class="progress-bar-gradient h-2.5 rounded-full" style="width: 92%;"></div>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-1">
+<h3 class="text-gray-800 text-lg font-bold leading-tight">Product Management Intern</h3>
+<p class="text-gray-500 text-sm">Product Innovators LLC</p>
+<div class="flex items-center text-gray-500 text-sm gap-4 mt-1">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">location_on</span>Remote</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">schedule</span>4 Months</span>
+</div>
+</div>
+<div class="bg-red-100 text-red-700 text-xs font-semibold px-3 py-1 rounded-full"> Skill Gap: Agile Methodologies </div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex gap-4 justify-between items-center">
+<p class="text-gray-600 text-sm font-medium">Match Score</p>
+<p class="text-[var(--primary-color)] text-sm font-bold">80%</p>
+</div>
+<div class="w-full rounded-full bg-gray-200 h-2.5">
+<div class="progress-bar-gradient h-2.5 rounded-full" style="width: 80%;"></div>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-1">
+<h3 class="text-gray-800 text-lg font-bold leading-tight">UX/UI Design Intern</h3>
+<p class="text-gray-500 text-sm">Design Dynamics Co.</p>
+<div class="flex items-center text-gray-500 text-sm gap-4 mt-1">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">location_on</span>Austin, TX</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">schedule</span>3 Months</span>
+</div>
+</div>
+<div class="bg-red-100 text-red-700 text-xs font-semibold px-3 py-1 rounded-full"> Skill Gap: Figma </div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex gap-4 justify-between items-center">
+<p class="text-gray-600 text-sm font-medium">Match Score</p>
+<p class="text-[var(--primary-color)] text-sm font-bold">88%</p>
+</div>
+<div class="w-full rounded-full bg-gray-200 h-2.5">
+<div class="progress-bar-gradient h-2.5 rounded-full" style="width: 88%;"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

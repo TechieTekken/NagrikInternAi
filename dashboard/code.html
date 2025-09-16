@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>NagrikInternAi - Dashboard</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --brand-primary: #0066ff;
+        --brand-secondary: #e6f0ff;
+        --brand-text-primary: #111418;
+        --brand-text-secondary: #5f6b7a;
+        --brand-surface: #ffffff;
+        --brand-border: #e5e7eb;
+      }
+      body {
+        font-family: 'Manrope', sans-serif;
+      }
+      .dashboard-card {
+        @apply bg-white rounded-lg p-6 shadow-sm transition-all duration-300 hover:shadow-lg;
+      }
+      .status-badge {
+        @apply px-3 py-1 text-xs font-medium rounded-full;
+      }
+      .status-applied {
+        @apply bg-blue-100 text-blue-800;
+      }
+      .status-interview {
+        @apply bg-yellow-100 text-yellow-800;
+      }
+      .status-rejected {
+        @apply bg-red-100 text-red-800;
+      }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+<div class="flex min-h-screen w-full flex-col">
+<header class="sticky top-0 z-10 flex items-center justify-between whitespace-nowrap border-b border-[var(--brand-border)] bg-[var(--brand-surface)] px-10 py-4 shadow-sm">
+<div class="flex items-center gap-3">
+<svg class="h-8 w-8 text-[var(--brand-primary)]" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z M13 7h-2v6h2V7zm0 8h-2v2h2v-2z"></path>
+</svg>
+<h1 class="text-xl font-bold text-[var(--brand-text-primary)]">NagrikInternAi</h1>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors" href="../index.html">Home</a>
+<a class="text-sm font-medium text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors" href="../profile_analysis/code.html">Profile</a>
+<a class="text-sm font-medium text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors" href="../internship_recommendations_1/code.html">Recommendations</a>
+<a class="text-sm font-medium text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors" href="../NagrikInternAi_chatbot/code.html">Chatbot</a>
+<a class="text-sm font-bold text-[var(--brand-primary)]" href="../dashboard/code.html">Dashboard</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDCV4kPEYwGrqZe5sWCqmZFw02nCyXSKN5ffGGGBxrqVLWZyCiYk8ZdJzXjFydNifEpixs2Njj0YloaeeLWeH9_VqCNKtiKLb65DV5N29K4UmhxLLkp1XrlE1zMSsmvjl_CLAsW3y4v-mOmEIRTyhX2PAx5zBjG7QGRS2vLytX9wmljcg95h9bKZAP5SJKSPZcik8zot4SrcRaqjcuYy9n7JMY7GYoQb7xGTZ96BYa_04PL0Ua3_VI2cKDbHMDclAlWgnj6oAE_D44");'></div>
+</div>
+</header>
+<main class="flex-1 bg-gray-50/50 p-6 md:p-10">
+<div class="mx-auto max-w-7xl">
+<div class="mb-8">
+<h2 class="text-3xl font-bold tracking-tight text-[var(--brand-text-primary)]">Dashboard</h2>
+<p class="text-[var(--brand-text-secondary)] mt-1">Here's a summary of your internship search.</p>
+</div>
+<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+<div class="dashboard-card border-l-4 border-[var(--brand-primary)]">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-[var(--brand-secondary)]">
+<span class="material-symbols-outlined text-2xl text-[var(--brand-primary)]">work</span>
+</div>
+<div>
+<p class="text-base font-medium text-[var(--brand-text-secondary)]">Total internships found</p>
+<p class="text-3xl font-bold text-[var(--brand-text-primary)]">12</p>
+</div>
+</div>
+</div>
+<div class="dashboard-card border-l-4 border-[var(--brand-primary)]">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-[var(--brand-secondary)]">
+<span class="material-symbols-outlined text-2xl text-[var(--brand-primary)]">person_search</span>
+</div>
+<div>
+<p class="text-base font-medium text-[var(--brand-text-secondary)]">Profile match percentage</p>
+<p class="text-3xl font-bold text-[var(--brand-text-primary)]">85%</p>
+</div>
+</div>
+</div>
+<div class="dashboard-card border-l-4 border-[var(--brand-primary)]">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-[var(--brand-secondary)]">
+<span class="material-symbols-outlined text-2xl text-[var(--brand-primary)]">school</span>
+</div>
+<div>
+<p class="text-base font-medium text-[var(--brand-text-secondary)]">Suggested next skills</p>
+<p class="text-xl font-bold text-[var(--brand-text-primary)]">Data Analysis</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 dashboard-card">
+<div class="flex items-center justify-between">
+<p class="text-lg font-semibold text-[var(--brand-text-primary)]">Profile Completion</p>
+<p class="font-semibold text-[var(--brand-primary)]">85%</p>
+</div>
+<div class="mt-3 h-2 w-full rounded-full bg-gray-200">
+<div class="h-2 rounded-full bg-[var(--brand-primary)]" style="width: 85%;"></div>
+</div>
+<p class="mt-2 text-sm text-[var(--brand-text-secondary)]">Complete your profile to get better recommendations.</p>
+</div>
+<div class="mt-8">
+<h3 class="text-2xl font-bold tracking-tight text-[var(--brand-text-primary)]">Internship Application Status</h3>
+<div class="mt-4 overflow-x-auto">
+<div class="inline-block min-w-full align-middle">
+<div class="overflow-hidden rounded-lg border bg-white shadow-sm">
+<table class="min-w-full divide-y divide-gray-200">
+<thead class="bg-gray-50">
+<tr>
+<th class="px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-[var(--brand-text-secondary)]" scope="col">Company</th>
+<th class="px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-[var(--brand-text-secondary)]" scope="col">Role</th>
+<th class="px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-[var(--brand-text-secondary)]" scope="col">Status</th>
+<th class="relative px-6 py-3" scope="col">
+<span class="sr-only">View</span>
+</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200 bg-white">
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-[var(--brand-text-primary)]">Tech Innovators Inc.</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-[var(--brand-text-secondary)]">Software Engineering Intern</td>
+<td class="whitespace-nowrap px-6 py-4">
+<span class="status-badge status-applied">Applied</span>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-right text-sm font-medium">
+<a class="text-[var(--brand-primary)] hover:text-blue-700" href="#">View</a>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-[var(--brand-text-primary)]">Global Solutions Ltd.</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-[var(--brand-text-secondary)]">Data Science Intern</td>
+<td class="whitespace-nowrap px-6 py-4">
+<span class="status-badge status-interview">Interview</span>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-right text-sm font-medium">
+<a class="text-[var(--brand-primary)] hover:text-blue-700" href="#">View</a>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-[var(--brand-text-primary)]">Creative Minds Co.</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-[var(--brand-text-secondary)]">UX/UI Design Intern</td>
+<td class="whitespace-nowrap px-6 py-4">
+<span class="status-badge status-rejected">Rejected</span>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-right text-sm font-medium">
+<a class="text-[var(--brand-primary)] hover:text-blue-700" href="#">View</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>
